@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_UIVida
+  m_Shader: {fileID: 4800000, guid: 606e6cd9c66756a418c51f088c835955, type: 3}
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Stripes:
+        m_Texture: {fileID: 2800000, guid: f48f8a177cd7f4c4ca4692cfd86db82e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Alpha: 1
+    - _ColorMask: 15
+    - _Fill: 1
+    - _ShineFrequency: 2
+    - _ShineIntensity: 0.8
+    - _ShineSharpness: 24
+    - _ShineSpeed: 0.8
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _StripeSpeed: 0.6
+    - _StripeStrength: 0.35
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _BackColor: {r: 0.059999965, g: 0.059999965, b: 0.079999976, a: 0.75}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _ColorHigh: {r: 0.24999997, g: 0.95, b: 0.34999996, a: 1}
+    - _ColorLow: {r: 0.9, g: 0.14999998, b: 0.09999997, a: 1}
+  m_BuildTextureStacks: []

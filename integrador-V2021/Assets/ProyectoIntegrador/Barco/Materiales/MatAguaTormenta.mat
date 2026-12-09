@@ -33,18 +33,18 @@ Material:
     - _Bias: 0
     - _DistanceDephFade: 0.96
     - _Float0: 6.86
-    - _HeightWavesSin: 0.3
+    - _HeightWavesSin: 0.5
     - _Power: 2.5
     - _Scale: 1
     - _Tessellation: 300
     - _Tiling: 4
     - _TimeScaleWaves: 2
     - _UmbralEspuma: 0.32
-    - _WaveFrecuency: 21.4
-    - _WaveHeight: 0.7
+    - _WaveFrecuency: 50
+    - _WaveHeight: 1.21
     - __dirty: 0
     m_Colors:
-    - _ColorEspuma: {r: 0.35, g: 0.4, b: 0.45, a: 0}
+    - _ColorEspuma: {r: 0.34999987, g: 0.3999999, b: 0.45, a: 0}
     - _Direction: {r: 0, g: 0.1, b: 0, a: 0}
-    - _WaterColor: {r: 0, g: 0.16, b: 0.3, a: 1}
+    - _WaterColor: {r: 0, g: 0.15999988, b: 0.2999999, a: 1}
   m_BuildTextureStacks: []

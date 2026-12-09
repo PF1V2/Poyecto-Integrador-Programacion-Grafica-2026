@@ -28,7 +28,7 @@ Material:
     - _OpacidadSilueta: 0.8
     - _RimPotencia: 3
     - _VelocidadOndulacion: 2
-    - __dirty: 1
+    - __dirty: 0
     m_Colors:
     - _ColorSilueta: {r: 0.4, g: 1, b: 0.6, a: 1}
   m_BuildTextureStacks: []

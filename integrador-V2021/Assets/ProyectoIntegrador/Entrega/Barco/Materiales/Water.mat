@@ -37,11 +37,14 @@ Material:
     - _Power: 2.5
     - _Scale: 1
     - _Tessellation: 300
+    - _Tiling: 1
     - _TimeScaleWaves: 2
+    - _UmbralEspuma: 0.35
     - _WaveFrecuency: 21.4
     - _WaveHeight: 0.5
     - __dirty: 0
     m_Colors:
+    - _ColorEspuma: {r: 0, g: 0, b: 0, a: 0}
     - _Direction: {r: 0, g: 0.1, b: 0, a: 0}
     - _WaterColor: {r: 0.0039215684, g: 0.7920056, b: 1, a: 1}
   m_BuildTextureStacks: []

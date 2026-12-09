@@ -32,7 +32,7 @@ Material:
     m_Floats:
     - _UmbralLuz: 0.75
     - _UmbralSombra: 0.45
-    - __dirty: 1
+    - __dirty: 0
     m_Colors:
     - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _ColorSombra: {r: 0.24999997, g: 0.29999998, b: 0.45, a: 1}

@@ -12,7 +12,7 @@ EditorBuildSettings:
     path: Assets/ProyectoIntegrador/Scenes/PI_02.unity
     guid: ed0f77b82796d1b4f91c594f97dd66c6
   - enabled: 1
-    path: Assets/ProyectoIntegrador/Scenes/PI_03.unity
+    path: Assets/ProyectoIntegrador/Entrega/Barco/PI_03.unity
     guid: 77502ad1ad1e1184ea0f06d4629fdcc8
   - enabled: 1
     path: Assets/ProyectoIntegrador/Scenes/PI_04.unity
